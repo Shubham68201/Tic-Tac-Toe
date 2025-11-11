@@ -31,6 +31,7 @@ Build Tool: Vite
 
 The file structure is organized around React components and game logic:
 
+```text
 tic-tac-toe/
 ├── public/
 │   └── vite.svg
@@ -59,7 +60,7 @@ tic-tac-toe/
 ├── package.json
 ├── README.md
 └── vite.config.js
-
+```
 
 🛠️ Installation
 
